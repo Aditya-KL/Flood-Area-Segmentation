@@ -141,12 +141,12 @@ Models are evaluated using:
 ```text
 Flood-Area-Segmentation/
 │
-├── ML_Project_2401CS80.ipynb
+├── 2401CS80_MLProject.ipynb
+├── 2401CS80_MLProject_Poster.pptx
+├── 2401CS80_MLProject_Report.pdf
 ├── README.md
 │
-└── dataset/
-    ├── Images/
-    └── Masks/
+└── outputs/
 ```
 
 *The dataset folder structure is illustrative; adjust it to match your actual repository.*
