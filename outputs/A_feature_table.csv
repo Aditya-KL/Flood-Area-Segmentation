@@ -1,0 +1,13 @@
+Group,Feature,Dims,Set,Why it helps for flood water
+Colour,"R, G, B",3,T,Basic colour of water (brown / grey / blue-green)
+Colour,"H, S, V",3,T,Muddy water has low saturation; hue separates it from vegetation
+Colour,"L*, a*, b* (CIE-Lab)",3,T,Lab distance is close to perceived colour difference
+Smoothed colour,"Lab Gaussian blur, sigma = 2, 4, 8",9,T,Neighbourhood colour; reduces pixel noise
+Smoothed colour,"Lab Gaussian blur, sigma = 2",3,S,"Cheapest smoothing scale, noise suppression"
+Colour,S (saturation),1,S,Cheap cue for muddy / grey water vs sky and vegetation
+Local statistics,"mean, std of L* (7x7, 15x15)",4,T,Water surfaces are smooth (low std)
+Local statistics,std of L* (7x7),1,S,One cheap smoothness cue
+Edges,"Sobel magnitude, Laplacian",2,T,"Buildings, trees and rubble have many edges"
+Texture,"Gabor bank, 4 orientations",4,T,Separates rippled water from foliage
+Position,"row y/H, column x/W",2,T,"In street photos water lies low, sky lies high"
+Position,row y/H,1,S,"Strong, nearly free cue about where water appears"

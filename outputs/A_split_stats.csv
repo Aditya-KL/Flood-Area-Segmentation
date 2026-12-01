@@ -1,0 +1,5 @@
+Split,Images,Flood Pixel Fraction,Masks Used For
+Labelled L,40,0.3645744323730469,Training (the only GT)
+Unlabelled U,163,,Never loaded
+Validation,29,0.37837640170393316,Tuning only
+Test,58,0.3830205983129041,Final evaluation only

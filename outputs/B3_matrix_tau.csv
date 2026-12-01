@@ -1,0 +1,5 @@
+,KNN-S,RF-S,GNB-S
+No teacher (GT of L),,,
+KNN-T,0.5,0.8,0.5
+RF-T,0.7,0.5,0.5
+GNB-T,0.6,0.6,0.9

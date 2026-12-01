@@ -1,0 +1,21 @@
+**B.5(a)** Most accurate teacher (test IoU): `RF-T` (`66.14%`). Teacher with the best students (mean test IoU of its 3 students): `RF-T` (`62.77%`).
+
+**B.5(a)** Fraction of $D$ kept at $\tau=0.95$ / teacher accuracy on those kept validation pixels: `KNN-T`: `35.6%` kept, `93.0%` correct; `RF-T`: `28.6%` kept, `96.0%` correct; `GNB-T`: `86.3%` kept, `80.4%` correct.
+
+**B.5(b)** Student type with the highest mean test IoU over the 3 teachers: `KNN-S` (`63.06%`).
+
+**B.5(c)** Distillation beat the no-teacher baseline in `2` of 9 pairs (test IoU). Mean $\Delta$IoU = `-1.61` pp, mean $\Delta$F1 = `-1.24` pp, best $\Delta$IoU = `0.17` pp, worst = `-4.35` pp.
+
+**B.5(d)** Students that matched or exceeded their teacher: `GNB-T` -> `KNN-S`.
+
+**B.5(e)** Best supervised student by validation IoU = `RF-T -> RF-S`: $\rho$ = `95.8%`, CR = `344.4x`, SU = `3.0x`.
+
+**B.4** Best pair `RF-T -> RF-S`: test IoU hard($\tau$ chosen) = `63.33%`, hard(all pixels) = `63.33%`, soft = `64.63%`.
+
+**C.4** Refinement: mean test IoU without Lloyd = `59.61%`, with Lloyd = `41.35%`; mean ARI without Lloyd = `0.176`, with Lloyd = `0.300` (lower ARI = student drifted away from teacher).
+
+**C.4** Inherited vs re-estimated mapping: mean test IoU inherited = `50.48%`, from L = `50.48%`. No-teacher KM-S test IoU = `41.33%`; KM-T = `40.85%`.
+
+**C.4** False-flood pixels of the best KM-S: `36.2%` lie in the upper third of the image (true flood: `19.6%`); mean saturation `0.192` (flood `0.178`, non-flood `0.294`); mean $L^*$ `62.5` (flood `67.1`, non-flood `39.7`).
+
+**D.1** Best supervised student (val IoU): `RF-T->RF-S`: F1 `77.55%`, IoU `63.33%`, $Z_{sup}$ = `71.86`. Best K-Means student: F1 `74.69%`, IoU `59.61%`, $Z_{unsup}$ = `68.66`. Supervised is better by `3.72` IoU points (labels needed: S uses `40` labelled images, U uses none for fitting and masks of L only for the cluster-to-class mapping).
