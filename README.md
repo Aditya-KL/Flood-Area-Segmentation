@@ -213,7 +213,7 @@ The project highlights the potential of lightweight machine learning models for 
 
 ---
 
-**Author:** Your Name
+**Author:** Aditya Kumar Lal
 
 **Project:** Flood Area Segmentation Using Machine Learning
 
